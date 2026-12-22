@@ -3,11 +3,11 @@
 All per-token prices, prompt caching multipliers, and batch discounts used in TokenTrim's cost engine were verified against official provider pricing documentation on **2026-12-22**. All figures are in **USD per 1M tokens**.
 
 ## OpenAI
-- **GPT-6.2 Astra** (flagship): input $8.00 / output $40.00 per 1M tokens — https://platform.openai.com/docs/pricing — checked 2026-12-22
+- **GPT-6.3 Astra** (flagship): input $8.00 / output $40.00 per 1M tokens — https://platform.openai.com/docs/pricing — checked 2026-12-22
 - **GPT-6.2 Sol** (mid-tier): input $2.00 / output $10.00 per 1M tokens — https://platform.openai.com/docs/pricing — checked 2026-12-22
 - **GPT-6 Luna** (smallest): input $0.10 / output $0.50 per 1M tokens — https://platform.openai.com/docs/pricing — checked 2026-12-22
 - Prompt caching (default 30-min TTL write at 1.25x base input; reads at 0.05x–0.10x):
-  - GPT-6.2 Astra: write $10.00 / read $0.80 per 1M tokens — https://platform.openai.com/docs/pricing — checked 2026-12-22
+  - GPT-6.3 Astra: write $10.00 / read $0.40 per 1M tokens — https://platform.openai.com/docs/pricing — checked 2026-12-22
   - GPT-6.2 Sol: write $2.50 / read $0.10 per 1M tokens — https://platform.openai.com/docs/pricing — checked 2026-12-22
   - GPT-6 Luna: write $0.125 / read $0.01 per 1M tokens — https://platform.openai.com/docs/pricing — checked 2026-12-22
 - Batch API: 50% discount on input and output tokens (24h async window) — https://platform.openai.com/docs/pricing — checked 2026-12-22
@@ -33,8 +33,8 @@ All per-token prices, prompt caching multipliers, and batch discounts used in To
 - **Mistral Large 4** (flagship): input $0.70 / output $2.10 per 1M tokens — https://mistral.ai/pricing — checked 2026-12-22
 - **Mistral 5 Flash** (mid-tier): input $0.21 / output $0.60 per 1M tokens — https://mistral.ai/pricing — checked 2026-12-22
 - **Mistral 5 Nano** (smallest): input $0.105 / output $0.30 per 1M tokens — https://mistral.ai/pricing — checked 2026-12-22
-- **Codestral** (code specialist): input $0.30 / output $0.90 per 1M tokens — https://mistral.ai/pricing — checked 2026-12-22
-- Prompt caching: write at standard input rate / read $0.07 (Large 4), $0.025 (5 Flash), $0.0125 (5 Nano), $0.03 (Codestral) per 1M tokens — https://mistral.ai/pricing — checked 2026-12-22
+- **Mistral Small 4** (mid-tier): input $0.15 / output $0.60 per 1M tokens — https://mistral.ai/pricing — checked 2026-12-22
+- Prompt caching: write at standard input rate / read $0.07 (Large 4), $0.025 (5 Flash), $0.0125 (5 Nano) per 1M tokens (Mistral Small 4 has no separate cached-input rate listed) — https://mistral.ai/pricing — checked 2026-12-22
 - Batch API: 50% discount off standard rates — https://mistral.ai/pricing — checked 2026-12-22
 
 ## DeepSeek
